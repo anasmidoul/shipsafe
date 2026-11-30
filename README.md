@@ -154,6 +154,6 @@ The Python SDK was added to make the API easier to use from Python applications.
 
 ## Demo
 
-[Watch the ShipSafe demo](https://youtu.be/c66Rpc2iatA)
+[Watch the ShipSafe demo](https://youtu.be/c66Rp2iatA)
 
 ShipSafe — Anas M — CS50x Final Project — 2026
